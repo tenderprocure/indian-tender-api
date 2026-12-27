@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Request an API key
+    url: https://tenderprocure.com/tender-data-api?utm_source=github&utm_medium=referral&utm_campaign=issue_link#request-access-form
+    about: Tell us what you are building and we will set up a key for your project.
